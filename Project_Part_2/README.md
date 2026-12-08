@@ -66,5 +66,4 @@ From `Project_Part_2/`, with NumPy and Matplotlib installed, run: `python3 main.
 
 ## Credits and assistance
 
-- Data: course CSV adapted from [PokéAPI's Pokémon table](https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon.csv). Plotting helper: supplied with the project.
-- Assistance: I used an AI assistant to write `main.py`, run it, and draft the results and explanations in this report.
+
